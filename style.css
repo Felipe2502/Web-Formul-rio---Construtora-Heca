@@ -1,0 +1,126 @@
+* {
+    padding: 0;
+    margin: 0;
+    --primary-color1: #214566;
+    --primary-color2: #fffafa;
+    --primary-color3: #000000;
+    --primary-color4: #383838;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+nav {
+    text-align: center;
+    background-color: var(--primary-color1);
+    height: 17vh;
+}
+
+.lista1 {
+    color: var(--primary-color2);
+    font-size: 25pt;
+    line-height: 2.3;
+}
+
+h2 {
+    text-align: center;
+    font-size: 15pt;
+    position: relative;
+    top: -44px;
+    color: var(--primary-color2);
+}
+
+.nav2 {
+    text-align: center;
+    background-color: var(--primary-color2);
+    height: 9vh;
+    margin-top: -23px;
+    box-shadow: 4px 4px 8px 1px var(--primary-color3);
+}
+
+li, a {
+    display: inline-block;
+    flex-direction: column;
+    font-size: 14pt;
+    padding: 0px 14px;
+    position: relative;
+    top: 9px;
+    text-decoration: none;
+    color: var(--primary-color4);
+}
+
+h1 {
+    text-align: left;
+    line-height: 3.7;
+    padding-left: 3%;
+    background-color: var(--primary-color2);
+    color: var(--primary-color1);
+    box-shadow: 4px 4px 8px 1px var(--primary-color3);
+    height: 84vh;
+    width: 430px;
+    font-size: 20pt;
+    position: relative;
+    border-radius: 12px;
+    left: 33%;
+    top: 28px;
+}
+
+p {
+    position: relative;
+    left: 36%;
+    top: -426px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    position: relative;
+    left: 36%;
+    top: -387px;
+}
+
+input {
+    max-width: 340px;
+    width: 330px;
+    margin: 0 auto;
+    display: block;
+    position: relative;
+    top: -410px;
+    border-radius: 7px;
+    height: 4vh;
+    left: 3%;
+    margin-bottom: 10px;
+}
+
+.documentolimpo {
+    max-width: 100px;
+    width: 40px;
+    padding-left: 35%;
+    position: relative;
+    top: -400px;
+}
+
+.anexarcurriculo {
+    position: relative;
+    top: -440px;
+    left: 37%;
+}
+
+.inputbutao {
+    max-width: 160px;
+    width: 152px;
+    border-radius: 7px;
+    height: 5vh;
+    background-color: var(--primary-color1);
+    color: var(--primary-color2);
+    cursor: pointer;
+    border: none;
+    margin-top: -7px;
+}
